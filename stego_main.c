@@ -13,13 +13,13 @@
 
 void stego_embed(char* data, size_t antal_elementer, size_t antal_elementer_besked ,const char* besked) {
     //int antal_runder = antal_elementer_besked *
-    int tælleindeks = 2;
+    int countindex = 2;
     for (int i = 0; i < antal_elementer_besked; i++) {
         for (int v = 0; v < BITS_PER_BYTE; v++) {
-            data[tælleindeks] = 
+            data[countindex] = 
 
 
-            tælleindeks += 4; 
+            countindex += 4; 
         }
     
                
